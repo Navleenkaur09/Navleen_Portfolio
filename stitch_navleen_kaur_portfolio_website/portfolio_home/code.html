@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Navleen Kaur | CS Student &amp; Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Geist:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#213145",
+                        "surface-container": "#e5eeff",
+                        "surface-dim": "#cbdbf5",
+                        "primary-fixed": "#d8e3fb",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#45474c",
+                        "surface-tint": "#545f73",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3323cc",
+                        "on-tertiary-fixed": "#191c1e",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "on-primary-container": "#8590a6",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f8f9ff",
+                        "secondary-fixed": "#e2dfff",
+                        "on-primary-fixed": "#111c2d",
+                        "on-tertiary-container": "#8d9092",
+                        "surface-bright": "#f8f9ff",
+                        "primary-container": "#1e293b",
+                        "on-background": "#0b1c30",
+                        "primary": "#091426",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "on-secondary-container": "#fffbff",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "secondary-container": "#645efb",
+                        "inverse-primary": "#bcc7de",
+                        "on-secondary-fixed": "#0f0069",
+                        "on-surface": "#0b1c30",
+                        "tertiary-container": "#26292b",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#eff4ff",
+                        "error-container": "#ffdad6",
+                        "secondary": "#4b41e1",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#dce9ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "tertiary": "#111516",
+                        "outline-variant": "#c5c6cd",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-primary-fixed-variant": "#3c475a",
+                        "primary-fixed-dim": "#bcc7de",
+                        "background": "#f8f9ff",
+                        "surface-variant": "#d3e4fe",
+                        "outline": "#75777d",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "2xl": "80px",
+                        "xs": "4px",
+                        "xl": "48px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Geist"],
+                        "display-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "code-sm": ["Geist"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-md": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "code-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f8f9ff;
+            color: #0b1c30;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tech-pattern {
+            background-image: radial-gradient(#4b41e1 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.1;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        @media (max-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant flex items-center justify-between px-md h-16">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="terminal">terminal</span>
+<span class="font-display-lg-mobile text-display-lg-mobile font-extrabold text-primary">Navleen Kaur</span>
+</div>
+<nav class="hidden md:flex gap-lg">
+<a class="font-label-md text-label-md text-secondary transition-colors duration-150" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-150" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-150" href="#">Projects</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors duration-150" href="#">Career</a>
+</nav>
+<button class="material-symbols-outlined text-on-surface-variant active:scale-95 transition-transform" data-icon="menu">menu</button>
+</header>
+<main class="pt-24 pb-20 px-4 md:px-xl max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="relative min-h-[618px] flex flex-col justify-center items-start py-xl">
+<div class="absolute inset-0 tech-pattern -z-10 rounded-xl"></div>
+<div class="max-w-3xl space-y-md">
+<div class="inline-flex items-center gap-sm px-4 py-1 bg-surface-container rounded-full border border-outline-variant">
+<span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+<span class="font-code-sm text-code-sm text-secondary uppercase tracking-widest">Available for hire</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                    Navleen Kaur
+                </h1>
+<p class="font-headline-sm text-headline-sm-mobile text-secondary">
+                    Computer Science Student &amp; Full-Stack Developer
+                </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Engineering student specializing in CS, with a strong foundation in Java, MERN stack, and a passion for building scalable web applications.
+                </p>
+<div class="flex flex-wrap gap-md pt-md">
+<button class="bg-secondary text-on-secondary px-lg py-md rounded-xl font-label-md text-label-md flex items-center gap-sm hover:opacity-90 active:scale-95 transition-all shadow-md">
+                        View Projects
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="border border-secondary text-secondary px-lg py-md rounded-xl font-label-md text-label-md hover:bg-surface-container transition-all active:scale-95">
+                        Get in Touch
+                    </button>
+</div>
+</div>
+<!-- Floating Decoration -->
+<div class="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-1/3 aspect-square">
+<div class="relative w-full h-full border border-outline-variant rounded-xl rotate-3 flex items-center justify-center p-md bg-white/50 backdrop-blur-sm shadow-xl">
+<img alt="Developer Workspace" class="rounded-lg object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500" data-alt="A professional high-end developer workspace in a minimalist setting. The scene features a sleek laptop on a clean white desk, surrounded by high-tech accessories and a warm coding light atmosphere. The color palette is dominated by deep indigo and slate grays with bright white highlights, evoking a sense of engineering precision and modern professional creativity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuQ5L-oCOtD5RTGNZ33fSYmr1prJ7yJQasfvyZ0fnGD2VHZjMg5ciIZ58u0upsJJEDmBrTbu6_K8WL-LeYPwAPsfcRFCttov-En3k4eysbDiNt7zJyYqHX3WdBby1Wt1LgvMKtjJVTZWJ4-J9bw6pPOq3K1yZ21IUSyZ4rxSHEl8BFwwhnKk9_802vyuca-E8aRtRoVliopcq14tq_RV9-l4FSPimB9IkGkTPmu9GFaphdM615j5HffR2kSPPXev6JusaIlcdPioKv"/>
+</div>
+</div>
+</section>
+<!-- Bento Highlights Section -->
+<section class="py-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-xl">At a Glance</h2>
+<div class="bento-grid">
+<!-- Stack Card -->
+<div class="col-span-12 md:col-span-8 bg-white border border-outline-variant p-lg rounded-xl hover:border-secondary transition-colors group">
+<div class="flex justify-between items-start mb-md">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="code_blocks">code_blocks</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">01</span>
+</div>
+<h3 class="font-headline-sm text-primary mb-sm">Technical Stack</h3>
+<div class="flex flex-wrap gap-sm">
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-code-sm text-code-sm rounded-full border border-outline-variant">Java</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-code-sm text-code-sm rounded-full border border-outline-variant">MongoDB</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-code-sm text-code-sm rounded-full border border-outline-variant">Express.js</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container font-code-sm text-code-sm rounded-full">React.js</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-code-sm text-code-sm rounded-full border border-outline-variant">Node.js</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-code-sm text-code-sm rounded-full border border-outline-variant">Tailwind CSS</span>
+</div>
+</div>
+<!-- Contact Detail Card -->
+<div class="col-span-12 md:col-span-4 bg-primary text-on-primary p-lg rounded-xl flex flex-col justify-between hover:scale-[1.02] transition-transform shadow-xl">
+<h3 class="font-headline-sm mb-md">Connect</h3>
+<div class="space-y-md">
+<div class="flex items-center gap-md group cursor-pointer">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="mail">mail</span>
+<span class="font-code-sm text-code-sm overflow-hidden text-ellipsis">navleenkaur0919@gmail.com</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="call">call</span>
+<span class="font-code-sm text-code-sm">+91 7054650292</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="location_on">location_on</span>
+<span class="font-code-sm text-code-sm">Lucknow, India</span>
+</div>
+</div>
+</div>
+<!-- Experience Preview -->
+<div class="col-span-12 md:col-span-4 border border-outline-variant p-lg rounded-xl bg-surface-container-low flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-secondary mb-sm" data-icon="school" style="font-size: 48px;">school</span>
+<h4 class="font-headline-sm text-primary">CS Student</h4>
+<p class="font-label-md text-on-surface-variant">Focusing on Scalable Systems</p>
+</div>
+<!-- Location Map Style Card -->
+<div class="col-span-12 md:col-span-8 relative h-48 rounded-xl overflow-hidden group">
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10"></div>
+<img alt="Lucknow City" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-altitude aerial view of Lucknow city at dusk, showcasing the vibrant urban grid and historic architecture. The image features a cool-toned evening light with soft streetlights beginning to glow in indigo and golden hues. The overall aesthetic is professional and clean, highlighting the structural beauty of a developing tech hub with a sophisticated atmosphere." data-location="Lucknow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEEA10JyG8Z8KS3VSa9cwW6uKlGPPV3RMVqV4jjokJdQS6p5ukGOdvEVTIQ48qdSObc95i_dM2RDB3WL_Ty1XYMljGnCtNaVcEdpvdZFk875T93Xkk6CtdlavdVhOxucBf-xpKrN4-iCD7bcW3sTJ9o5g_fFjU0o0s67eqADRo3Q6AMxqSckFLUUcaJqkr884zWdyiDXB8OYcndDJ_PbmJ-9_d4zIVFAI8cdmMlu7N2r0CXbKwMd9nCtC7HYvOLXMdKTAoqGyvWbBS"/>
+<div class="absolute bottom-md left-md z-20 bg-white/90 backdrop-blur-md px-4 py-2 rounded-lg border border-outline-variant">
+<span class="font-label-md text-primary flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="my_location">my_location</span>
+                            Based in Lucknow
+                        </span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl mb-20 bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col items-center gap-md px-md text-center max-w-container-max mx-auto">
+<div class="flex gap-lg">
+<a class="font-code-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">LinkedIn</a>
+<a class="font-code-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">GitHub</a>
+<a class="font-code-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Email</a>
+</div>
+<p class="font-code-sm text-on-surface-variant">© 2024 Navleen Kaur • Built with Logic</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-4 bg-surface border-t border-outline-variant shadow-md rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+<span class="font-label-md text-label-md">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-label-md text-label-md">Career</span>
+</a>
+</nav>
+<!-- FAB (Contextual for Home) -->
+<div class="fixed bottom-24 right-md z-40 hidden md:block">
+<button class="w-14 h-14 rounded-full bg-secondary text-on-secondary shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</div>
+</body></html>
